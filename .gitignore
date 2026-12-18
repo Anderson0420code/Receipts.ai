@@ -1,0 +1,13 @@
+# 使用者的帳本資料（個人對帳紀錄，不進版控）
+receipts.jsonl
+*.jsonl
+!demo/receipts_demo.jsonl
+
+# 產生的報告
+receipts_report.html
+demo_report.html
+report.md
+
+# Python
+__pycache__/
+*.pyc
